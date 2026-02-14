@@ -6,6 +6,8 @@ A powerful and reliable script executor for Roblox with an intuitive interface a
 
 Compatible with Windows 10/11 (64-bit), iOS, Android, macOS. Extract the ZIP file and run as administrator for optimal performance.
 
+<img width="1080" height="597" alt="image" src="https://github.com/user-attachments/assets/574fed69-941e-44c7-89ca-bc2c09648a88" />
+
 ## Key Features
 
 Delta Executor stands out with its robust feature set designed for modern Roblox scripting needs:
